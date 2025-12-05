@@ -1,0 +1,73 @@
+[01-Dec-2025 16:58:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'school_db.login_attempts' doesn't exist in C:\xampp\htdocs\school system\db.php:236
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(236): mysqli->prepare('DELETE FROM log...')
+#1 C:\xampp\htdocs\school system\login.php(22): check_rate_limit('::1', 5, 900)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 236
+[01-Dec-2025 16:58:25 Europe/Berlin] 🚨 FATAL ERROR: Uncaught mysqli_sql_exception: Table 'school_db.login_attempts' doesn't exist in C:\xampp\htdocs\school system\db.php:236
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(236): mysqli->prepare('DELETE FROM log...')
+#1 C:\xampp\htdocs\school system\login.php(22): check_rate_limit('::1', 5, 900)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 236
+[01-Dec-2025 17:01:13 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(60): record_login_attempt('::1', 'salim', true)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:01:13 Europe/Berlin] 🚨 FATAL ERROR: Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(60): record_login_attempt('::1', 'salim', true)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:56:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(69): record_login_attempt('::1', 'linxz@_1', false)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:56:22 Europe/Berlin] 🚨 FATAL ERROR: Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(69): record_login_attempt('::1', 'linxz@_1', false)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:56:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(69): record_login_attempt('::1', 'linxz@_1', false)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:56:41 Europe/Berlin] 🚨 FATAL ERROR: Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(69): record_login_attempt('::1', 'linxz@_1', false)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:56:55 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(69): record_login_attempt('::1', 'admin', false)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:56:55 Europe/Berlin] 🚨 FATAL ERROR: Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(69): record_login_attempt('::1', 'admin', false)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:58:12 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(60): record_login_attempt('::1', 'salim', true)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 17:58:12 Europe/Berlin] 🚨 FATAL ERROR: Uncaught mysqli_sql_exception: Unknown column 'user_agent' in 'field list' in C:\xampp\htdocs\school system\db.php:260
+Stack trace:
+#0 C:\xampp\htdocs\school system\db.php(260): mysqli->prepare('\r\n        INSER...')
+#1 C:\xampp\htdocs\school system\login.php(60): record_login_attempt('::1', 'salim', true)
+#2 {main}
+  thrown in C:\xampp\htdocs\school system\db.php on line 260
+[01-Dec-2025 18:38:26 Europe/Berlin] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\school system\register.php on line 13
